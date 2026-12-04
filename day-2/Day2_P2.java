@@ -85,5 +85,6 @@ class Day2_P2 {
         }
         // roygbv
         System.out.println(total_dist);
+        sc.close();
     }
 }

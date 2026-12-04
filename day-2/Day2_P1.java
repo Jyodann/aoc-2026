@@ -39,5 +39,6 @@ class Day2_P1 {
         }
 
         System.out.println(total_dist);
+        sc.close();
     }
 }
