@@ -15,7 +15,7 @@ class Day2_P2 {
         HashMap<Character, Integer> counts_of_chars = new HashMap<>();
         String waypoints = "roygbv";
         char[] waypoints_char = waypoints.toCharArray();
-        Scanner sc = new Scanner(new File("./input"));
+        Scanner sc = new Scanner(new File("./sample_2"));
 
         char[] path = sc.next().toCharArray();
 
